@@ -8,7 +8,7 @@ usage: spotify-videos [-h] [-v] [--debug] [-n] [-f] [-a VLC_ARGS]
                       [--client-secret CLIENT_SECRET]
 ```
 
-| Option                           | Description         |
+| Argument                         | Description         |
 |----------------------------------|---------------------|
 | `-n`, `--no-lyrics`              | do not print lyrics |
 | `-f`, `--fullscreen`             | play videos in fullscreen mode |
