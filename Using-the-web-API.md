@@ -9,7 +9,7 @@ The downsides are:
 
 The web API can be enabled inside the config file or passed as arguments. Example of the section inside the config file:
 ```ini
-use_web_api = False
+use_web_api = True
 username = 
 client_id = 
 client_secret = 
