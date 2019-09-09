@@ -8,7 +8,7 @@ Helpful documentation links for contributing:
 
 You can run the module locally with `python -m spotify_videos`.
 
-This project uses `unittest` for testing. The tests can be run with `python -m unittest` or `python -m unittest discover -s tests`
+This project uses `unittest` for testing. Run them with `python -m unittest` or `python -m unittest discover -s tests`
 
 # Current limitations
 
