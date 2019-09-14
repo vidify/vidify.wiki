@@ -18,8 +18,8 @@ usage: spotify-videos [-h] [-v] [--debug] [--config-file CONFIG_PATH] [-n]
 | `--height <MAX_HEIGHT>`          | set the maximum height for the played videos |
 | `--use-mpv`                      | use [mpv](https://mpv.io/) instead of [VLC](https://www.videolan.org/vlc/index.html) to play videos. Note: requires `python-mpv`, see the [installation guide](https://github.com/marioortizmanero/spotify-music-videos) for more. |
 | `-w, --use-web-api`              | use Spotify's web API. See this [page](https://github.com/marioortizmanero/spotify-music-videos/wiki/Using-the-web-API) for more info about how to set it up. |
-| `--client-id <CLIENT_ID>`        | your client ID. Mandatory if the web API is being used. Check the [compatibility section](#compatibility) to learn how to obtain yours. Example: `--client-id='5fe01282e44241328a84e7c5cc169165'` |
-| `--client-secret <CLIENT_SECRET>`| your client secret ID. Mandatory if the web API is being used. Check the [compatibility section](#compatibility) to learn how to obtain yours. Example: `--client-secret='2665f6d143be47c1bc9ff284e9dfb350'` |
+| `--client-id <CLIENT_ID>`        | your client ID. Mandatory if the web API is being used. Check the [web API page](https://github.com/marioortizmanero/spotify-music-videos/wiki/Using-the-web-API) to learn how to obtain yours. Example: `--client-id='5fe01282e44241328a84e7c5cc169165'` |
+| `--client-secret <CLIENT_SECRET>`| your client secret ID. Mandatory if the web API is being used. Check the [web API page](https://github.com/marioortizmanero/spotify-music-videos/wiki/Using-the-web-API) to learn how to obtain yours. Example: `--client-secret='2665f6d143be47c1bc9ff284e9dfb350'` |
 
 
 ## Advanced:
