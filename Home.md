@@ -1,4 +1,4 @@
-**Welcome to the spotify-music-videos wiki!**
+**Welcome to the Spotify Music Videos wiki!**
 
 Spotify Music Videos is simple tool to show Youtube **music videos** and **lyrics** for the currently playing Spotify songs with VLC. You can find the more basic info in the [Readme](https://github.com/marioortizmanero/spotify-music-videos/tree/next). Other important pages:
 
