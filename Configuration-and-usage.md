@@ -3,10 +3,11 @@ Just running `spotify-videos` in your terminal should work, but here's more info
 # Arguments
 ```
 usage: spotify-videos [-h] [-v] [--debug] [--config-file CONFIG_PATH] [-n]
-                      [-f] [--vlc-args VLC_ARGS] [--use-mpv]
-                      [--width MAX_WIDTH] [--height MAX_HEIGHT] [-w]
-                      [--client-id CLIENT_ID] [--client-secret CLIENT_SECRET]
-                      [--redirect-uri REDIRECT_URI]
+                      [-f] [--use-mpv] [--width MAX_WIDTH]
+                      [--height MAX_HEIGHT] [-w] [--client-id CLIENT_ID]
+                      [--client-secret CLIENT_SECRET]
+                      [--redirect-uri REDIRECT_URI] [--vlc-args VLC_ARGS]
+                      [--mpv-flags MPV_FLAGS]
 ```
 
 | Argument                         | Description         |
@@ -27,6 +28,7 @@ usage: spotify-videos [-h] [-v] [--debug] [--config-file CONFIG_PATH] [-n]
 |----------------------------------|---------------------|
 | `--config-file <PATH>`           | indicate the path of your config file.  |
 | `--vlc-args <VLC_ARGS>`          | custom arguments used when opening VLC. Note that some like `args='--fullscreen'` won't work in here |
+| `--mpv-flags <MPV_ARGS>`         | custom boolean flags used when opening mpv, with dashes and separated by spaces. Not intended for customization, only debugging and simple things. If you want to load non-boolean flags and such, use a config file. |
 | `--redirect-uri <REDIRECT_URI>`| optional redirect uri to get the web API authorization token. The default is http://localhost:8888/callback/ |
 
 # The config file
