@@ -23,8 +23,6 @@ After selecting the Spotify web API, the interface will ask you for your Client 
 3. Go to `Edit Settings` and copy-paste `http://localhost:8888/callback/` in the Redirect URIs field.
 4. You can now copy your Client ID and Client Secret and input them when you launch the app for the first time. Or you can pass them as arguments or save them in your config file.
 
-You will be prompted to paste the resulting URL that was opened in your browser into the program. It will be a broken website but all you need is the URL. After doing it, the authorization process will be complete. The auth info will be saved into the config file for future usage.
-
 Obtaining these credentials is required because Vidify doesn't have a server to manage them. The app doesn't communicate with external sources apart from Spotify for now. The client secret is a private key, so do not upload or share it with anyone.
 
 If you want to use a redirect uri other than the default one, you'll have to specify it with the `--redirect-uri` argument, or with the `redirect_uri` option in the config file.
