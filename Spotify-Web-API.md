@@ -25,4 +25,11 @@ After selecting the Spotify web API, the interface will ask you for your Client 
 
 Obtaining these credentials is required because Vidify doesn't have a server to manage them. The app doesn't communicate with external sources apart from Spotify for now. The client secret is a private key, so do not upload or share it with anyone.
 
-If you want to use a redirect uri other than the default one, you'll have to specify it with the `--redirect-uri` argument, or with the `redirect_uri` option in the config file.
+If you want to use a redirect uri other than the default one, you'll have to specify it with the `--redirect-uri` argument, or with the `redirect_uri` option in the config file. Here are the API-specific options:
+
+| Argument                         | Config option                           |
+|----------------------------------|-----------------------------------------|
+| `--api spotify_web`              | `api = spotify_web` inside `[Defaults]` |
+| `--client-id <CLIENT_ID>`        | `client_id` inside `[SpotifyWeb]`       |
+| `--client-secret <CLIENT_SECRET>`| `client_secret` inside `[SpotifyWeb]`   |
+| `--redirect-uri <REDIRECT_URI>`  | `redirect_uri` inside `[SpotifyWeb]`    |
