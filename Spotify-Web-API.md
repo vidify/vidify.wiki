@@ -33,3 +33,8 @@ If you want to use a redirect uri other than the default one, you'll have to spe
 | `--client-id <CLIENT_ID>`        | `client_id` inside `[SpotifyWeb]`       |
 | `--client-secret <CLIENT_SECRET>`| `client_secret` inside `[SpotifyWeb]`   |
 | `--redirect-uri <REDIRECT_URI>`  | `redirect_uri` inside `[SpotifyWeb]`    |
+
+
+### Current limitations
+* Spotify's Web API doesn't allow function calls on updates like DBus, meaning that the metadata has to be manually updated every second and checked in case of changes.
+* A server is needed to get a working `redirect_uri` and a much easier Spotify login. So a website should be created in the future, rather than implementing it with flask on localhost only because of this. But it require some funding to host the site.
