@@ -1,1 +1,1 @@
-Welcome to the spotify-music-videos wiki!
+This wiki only has information about the APIs. If you want an introduction of the app, please read the [README](https://github.com/marioortizmanero/spotify-music-videos).
