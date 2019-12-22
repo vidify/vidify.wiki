@@ -3,3 +3,7 @@ This is the default API used currently in the app. It obtains information from S
 * [PyGI](https://pygobject.readthedocs.io/en/latest/) (not packaged on PyPi, you need to install it from your distribution's repository - it's usually called python-gi, python-gobject or pygobject). Here's a quick [tutorial](https://pygobject.readthedocs.io/en/latest/getting_started.html) on how to install it on most systems.
 
 * [GLib](https://developer.gnome.org/glib/). You most likely have it installed already.
+
+
+### Current limitations
+* Spotify on Linux doesn't currently support the MPRIS property `Position` so the starting offset is calculated manually and may be a bit rough.
