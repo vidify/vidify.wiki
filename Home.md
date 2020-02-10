@@ -1,1 +1,1 @@
-This wiki only has information about the APIs. If you want an introduction of the app, please read the [README](https://github.com/marioortizmanero/spotify-music-videos).
+This wiki only has information about the APIs. If you want an introduction of the app, please read the [README](https://github.com/vidify/vidify).
