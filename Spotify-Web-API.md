@@ -3,7 +3,7 @@ All the supported platforms have a way to obtain song data from the desktop Spot
 * You have to sign in and set it up manually (only once though)
 * Only Spotify Premium users are able to use some functions
 * API calls are limited
-* More internet usage is needed to communicate with Spotify
+* More internet usage is needed to continuously communicate with Spotify
 
 The simplest way to activate the web API is by selecting it in the GUI when the app is launched for the first time. After selecting the Spotify Web API, Vidify will ask you for your Client ID and Client secret. These are the keys Spotify uses to access your account's data from external sources (the currently playing song). Here's how to obtain them:
 
