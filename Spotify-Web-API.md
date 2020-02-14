@@ -15,9 +15,9 @@ The simplest way to activate the web API is by selecting it in the GUI when the 
 *The client secret is a private key, so do not upload or share it with anyone.*
 
 ### Advanced usage
+You can also pass `--api spotify_web` as an argument to activate the Spotify Web API, or save it inside your config file inside the `[Defaults]` section as `api = spotify_web`.
 
-
-If you want to use a redirect uri other than the default one, you'll have to specify it with the `--redirect-uri` argument, or with the `redirect_uri` option in the config file. Here are the API-specific options:
+The credentials input in the GUI will automatically be saved inside the config file. But if you want to use a redirect uri other than the default one (`http://localhost:8888/callback/`), you'll have to specify said option:
 
 | Argument                         | Config option                           |
 |----------------------------------|-----------------------------------------|
