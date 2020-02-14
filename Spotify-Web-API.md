@@ -3,6 +3,7 @@ All the supported platforms have a way to obtain song data from the desktop Spot
 * You have to sign in and set it up manually (only once though)
 * Only Spotify Premium users are able to use some functions
 * API calls are limited
+* More internet usage is needed to communicate with Spotify
 
 The simplest way to activate the web API is by selecting it in the GUI when the app is launched for the first time. After selecting the Spotify Web API, Vidify will ask you for your Client ID and Client secret. These are the keys Spotify uses to access your account's data from external sources (the currently playing song). Here's how to obtain them:
 
@@ -26,5 +27,4 @@ Everything input in the GUI will automatically be saved inside the config file. 
 
 
 ### Current limitations
-* Spotify's Web API doesn't allow function calls on updates like DBus, meaning that the metadata has to be manually updated every second and checked in case of changes.
-* A server is needed to get a working `redirect_uri` and a much easier Spotify login. So a website should be created in the future, rather than implementing it with flask on localhost only because of this. But it require some funding to host the site.
+* Spotify's Web API doesn't allow function calls on updates like [DBus](https://github.com/vidify/vidify/wiki/Linux-Media-Players), meaning that the metadata has to be manually updated every second and checked in case of changes.
