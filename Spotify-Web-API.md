@@ -4,26 +4,17 @@ All the supported platforms have a way to obtain song data from the desktop Spot
 * Only Spotify Premium users are able to use some functions
 * API calls are limited
 
-The simplest way to use the web API is by selecting it in the GUI when the app is launched for the first time, or by passing `--api spotify_web` as an argument and following the instructions in the GUI to get access. You can also enable it directly from the config file, like this:
-
-```ini
-[Defaults]
-api = spotify_web
-
-[WebAPI]
-client_id = 5fe01282e44241328a84e7c5cc169165
-client_secret = 2665f6d143be47c1bc9ff284e9dfb350
-```
-
-After selecting the Spotify web API, the interface will ask you for your Client ID and Client secret. These are the keys Spotify uses to access your account's data from external sources (the currently playing song). Here's how to obtain them:
+The simplest way to use the web API is by selecting it in the GUI when the app is launched for the first time, or by passing `--api spotify_web` as an argument. After selecting the Spotify Web API, Vidify will ask you for your Client ID and Client secret. These are the keys Spotify uses to access your account's data from external sources (the currently playing song). Here's how to obtain them:
 
 ### Obtaining your client ID and client secret:
 1. Go to the [Spotify Developers Dashboard](https://developer.spotify.com/dashboard/applications).
 2. Create a new client ID. You can fill the descriptions as you like. Select `No` when asked if it's a commercial integration and accept the Terms and Conditions in the next step.
 3. Go to `Edit Settings` and copy-paste `http://localhost:8888/callback/` in the Redirect URIs field.
-4. You can now copy your Client ID and Client Secret and input them when you launch the app for the first time. Or you can pass them as arguments or save them in your config file.
+4. You can now copy your Client ID and Client Secret and input them when you launch the app for the first time.
 
-Obtaining these credentials is required because Vidify doesn't have a server to manage them. The app doesn't communicate with external sources apart from Spotify for now. The client secret is a private key, so do not upload or share it with anyone.
+*The client secret is a private key, so do not upload or share it with anyone.*
+
+### Advanced usage
 
 If you want to use a redirect uri other than the default one, you'll have to specify it with the `--redirect-uri` argument, or with the `redirect_uri` option in the config file. Here are the API-specific options:
 
