@@ -27,4 +27,4 @@ Everything input in the GUI will automatically be saved inside the config file. 
 
 
 ### Current limitations
-* Spotify's Web API doesn't allow function calls on updates like [DBus](https://github.com/vidify/vidify/wiki/Linux-Media-Players), meaning that the metadata has to be manually updated every second and checked in case of changes.
+* Spotify's Web API doesn't have an asynchronous event loop like [DBus](https://github.com/vidify/vidify/wiki/Linux-Media-Players), meaning that the metadata has to be manually updated every second and checked in case of changes.
