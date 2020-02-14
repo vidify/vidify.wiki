@@ -7,4 +7,4 @@ This is the default API used currently in the app. It obtains information from a
 
 ### Current limitations
 * Spotify on Linux doesn't currently support the MPRIS property `Position`.
-* Changing players while the app is open won't refresh the player to the last one. This will be implemented in the future.
+* Currently, changing players while the app is open won't refresh the player to the last one.
