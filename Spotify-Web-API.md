@@ -4,7 +4,7 @@ All the supported platforms have a way to obtain song data from the desktop Spot
 * Only Spotify Premium users are able to use some functions
 * API calls are limited
 
-The simplest way to use the web API is by selecting it in the GUI when the app is launched for the first time, or by passing `--api spotify_web` as an argument. After selecting the Spotify Web API, Vidify will ask you for your Client ID and Client secret. These are the keys Spotify uses to access your account's data from external sources (the currently playing song). Here's how to obtain them:
+The simplest way to activate the web API is by selecting it in the GUI when the app is launched for the first time. After selecting the Spotify Web API, Vidify will ask you for your Client ID and Client secret. These are the keys Spotify uses to access your account's data from external sources (the currently playing song). Here's how to obtain them:
 
 ### Obtaining your client ID and client secret:
 1. Go to the [Spotify Developers Dashboard](https://developer.spotify.com/dashboard/applications).
@@ -15,6 +15,7 @@ The simplest way to use the web API is by selecting it in the GUI when the app i
 *The client secret is a private key, so do not upload or share it with anyone.*
 
 ### Advanced usage
+
 
 If you want to use a redirect uri other than the default one, you'll have to specify it with the `--redirect-uri` argument, or with the `redirect_uri` option in the config file. Here are the API-specific options:
 
