@@ -15,7 +15,7 @@ The simplest way to activate the web API is by selecting it in the GUI when the 
 *The client secret is a private key, so do not upload or share it with anyone.*
 
 ### Advanced usage
-Everything input in the GUI will automatically be saved inside the config file. If you want to use a redirect uri other than the default one (`http://localhost:8888/callback/`), you'll have to specify said option. Here's a table with the related options available:
+Everything input in the GUI will automatically be saved inside the config file. If you want to use a redirect uri other than the default one (`http://localhost:8888/callback/`), you'll have to specify it as an argument or in the config file. Here's a table with the related options available:
 
 | Argument                         | Config option                           |
 |----------------------------------|-----------------------------------------|
