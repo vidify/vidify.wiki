@@ -18,17 +18,21 @@ The provided version name should be checked inside the implementation in order t
 
 The Vidify server is able to handle multiple connections at once, so you should take that in mind when developing your implementation.
 
+The protocol communication is based on JSON messages with UTF-8 encoding.
+
 ## Connection acknowledgement
-To establish a connection between a Vidify server and an app, there must first take place a confirmation. The app will send its own version, along with some additional data, in order to make sure that both are compatible. These are the defined fields for the initial message:
+To establish a connection between a Vidify server and an app, there must first take place a confirmation. The app will send its own ID, along with some additional data, in order to make sure that both are compatible. This is currently not used inside Vidify's external player, but it's still required for future features.
+
+These are the defined fields for the initial message:
 
 ```
 {
     'id': 'com.glowapps.vidify',
-    'version'?: '0.3.2'  # optional
+    'version': '0.3.2'  # optional
 }
 ```
 
-The ID is always required. The server's data is already provided in the NSD attributes. That way, if they are incompatible, there's no need to connect them in the first place. The server will reply with the following structure:
+The ID, should be unique to avoid collisions with other implementations. The server will reply with the following structure:
 
 ```
 {
@@ -38,7 +42,7 @@ The ID is always required. The server's data is already provided in the NSD attr
 ```
 
 ## Communication
-The protocol is based on JSON messages
+Once the connection has been established successfully, the client doesn't need to send any other messages. The Vidify server will notify all its connected clients of updates in the music video metadata with these fields:
 
 ```
 {
@@ -49,7 +53,6 @@ The protocol is based on JSON messages
 }
 ```
 
-`url` is a mandatory field that indicates in respect to what video the update is being sent. The client will compare it to the currently playing video. If it's the same, it will just update it. Otherwise, a new video will startplaying with the indicated properties.
+`url` is a mandatory field that indicates in respect to what video the update is being sent. The client will compare it to the currently playing video. If it's the same, it will just update its metadata. Otherwise, a new video will start playing with the indicated properties.
 
 The position field can be indicated as relative or absolute to the current status to the video. If both are provided, the absolute position has priority over the relative.
-
