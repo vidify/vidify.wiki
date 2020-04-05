@@ -1,3 +1,5 @@
+*This wiki will soon be removed. Please refer to the official website's wiki from now on: https://vidify.org/wiki/the-external-player-protocol/*
+
 The external player defines a public model to follow to communicate with other devices. That way, anyone can implement their own app or program to display the videos. Here's a more detailed description of how to do so:
 
 ## Establishing the connection
