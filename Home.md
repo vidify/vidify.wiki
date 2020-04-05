@@ -1,1 +1,1 @@
-This wiki only has information about the APIs. If you want an introduction of the app, please read the [README](https://github.com/vidify/vidify).
+This wiki will soon be removed. Please refer to the official website's wiki from now on: https://vidify.org/wiki/
