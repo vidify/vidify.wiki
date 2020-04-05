@@ -1,3 +1,5 @@
+*This wiki will soon be removed. Please refer to the official website's wiki from now on: https://vidify.org/wiki/spotify-web-api/*
+
 All the supported platforms have a way to obtain song data from the desktop Spotify app, but it may not be as reliable as the official web API, or may lack features in comparison to it. For example, with the Spotify Web API, you can control the music on other devices other than where Vidify is running. However, it also brings other downsides:
 
 * You have to sign in and set it up manually (only once though)
