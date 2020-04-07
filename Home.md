@@ -1,1 +1,1 @@
-This wiki will soon be removed. Please refer to the official website's wiki from now on: https://vidify.org/wiki/
+Please refer to the official website's wiki: https://vidify.org/wiki/
